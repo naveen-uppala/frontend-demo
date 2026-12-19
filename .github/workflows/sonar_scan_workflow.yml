@@ -39,4 +39,4 @@ jobs:
           projectBaseDir: ./
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SONAR_TOKEN: a4f8cd95b29513ef4e7da639a35ffe3401a10f13
+          SONAR_TOKEN: 4a7a0875f8194b3efa777ff6cea5c7ea7c5976ce
